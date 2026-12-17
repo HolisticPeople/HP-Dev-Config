@@ -64,4 +64,4 @@ jobs:
         run: |
           if [ -z "$SSH_PORT" ]; then SSH_PORT=22; fi
           ssh -p "$SSH_PORT" "$SSH_USER@$SSH_HOST" \
-            "cd ~/public && wp kinsta cache purge --all"
+            "cd ~/public && wp kinsta cache purge --site && wp kinsta cache purge --cdn"
